@@ -16,10 +16,10 @@ I have 5 years of experience and have worked remotely with teams in the 🇺🇸
 - **[Rakat (রাকাত)](https://rakat.vercel.app)** _(currently building)_: a Bengali Islamic companion app with location-based prayer times and the 99 names of Allah (Next.js, Tailwind CSS)
 - **[Photo Payload](https://photopayload.com)**: see what your photo carries. A private, in-browser tool that inspects image metadata (EXIF, GPS, XMP, IPTC, C2PA), flags AI-generation evidence and strips metadata without re-encoding (Next.js, TypeScript)
 - **[Prithibinama](https://prithibinama.com)**: a Bangla editorial publication built with Astro, MDX and Tailwind CSS, deployed on Cloudflare Workers
+- **[besttask](https://github.com/saifulshihab/besttask)**: Kanban project and task manager with a built-in MCP server, so AI assistants like Claude Code and Cursor can work on your tasks. · [Live](https://besttask.vercel.app)
 - **[facebook-clone](https://github.com/saifulshihab/facebook-clone)**: Facebook UI clone with React, React Router 6 and Tailwind CSS ⭐ 120+ · [Live](https://im-not-phishing.vercel.app)
 - **[card-32](https://github.com/saifulshihab/card-32)**: real-time multiplayer card game with React and Socket.io · [Live](https://card-32-dev.netlify.app)
 - **[dev-forum](https://github.com/saifulshihab/dev-forum)**: a place for developers to show their work, bid on projects and connect with recruiters · [Live](https://dev-forum-rho.vercel.app)
-- **[besttask](https://github.com/saifulshihab/besttask)**: task management app · [Live](https://besttask.vercel.app)
 - **[futbol-kick](https://github.com/saifulshihab/futbol-kick)**: football match, team and news tracker · [Live](https://futbol-kick.vercel.app)
 - **[merge-safe](https://github.com/saifulshihab/merge-safe)**: npm package for deep merges that only update existing keys · [npm](https://www.npmjs.com/package/@shiha6/merge-safe)
 - **[multi-vendor-ecommerce](https://github.com/saifulshihab/multi-vendor-ecommerce)**: full-stack multi-vendor e-commerce app
