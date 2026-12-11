@@ -2,7 +2,7 @@
 
 **Full-stack engineer from Dhaka, Bangladesh 🇧🇩.** I build web and mobile products with TypeScript, React, Next.js, React Native and Node.js, and lately I've been building things with AI ⚡
 
-I have ~5 years of experience and have worked remotely with teams in the 🇺🇸 US, 🇵🇹 Portugal and 🇲🇾 Malaysia.
+I have 5 years of experience and have worked remotely with teams in the 🇺🇸 US, 🇵🇹 Portugal and 🇲🇾 Malaysia.
 
 🌐 [saiful-islam.vercel.app](https://saiful-islam.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/saifulshihab) · 🐦 [X / Twitter](https://x.com/ShihabSWE)
 
