@@ -12,7 +12,7 @@ I have 5 years of experience and have worked remotely with teams in the 🇺🇸
 
 ### 🧪 Things I've Built
 
-- **Lightminute 🪐** _(currently building)_: a 3D space website where you travel between planets and explore them
+- **[Lightminute](https://lightminute.saifulshihab29-1be.workers.dev) 🪐** _(currently building)_: a 3D space website where you travel between planets and explore them
 - **[Rakat (রাকাত)](https://rakat.vercel.app)** _(currently building)_: a Bengali Islamic companion app with location-based prayer times and the 99 names of Allah (Next.js, Tailwind CSS)
 - **[Photo Payload](https://photopayload.com)**: see what your photo carries. A private, in-browser tool that inspects image metadata (EXIF, GPS, XMP, IPTC, C2PA), flags AI-generation evidence and strips metadata without re-encoding (Next.js, TypeScript)
 - **[Prithibinama](https://prithibinama.com)**: a Bangla editorial publication built with Astro, MDX and Tailwind CSS, deployed on Cloudflare Workers
