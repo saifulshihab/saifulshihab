@@ -18,7 +18,7 @@ I have 5 years of experience and have worked remotely with teams in the 🇺🇸
 - **[Prithibinama](https://prithibinama.com)**: a Bangla editorial publication built with Astro, MDX and Tailwind CSS, deployed on Cloudflare Workers
 - **[besttask](https://github.com/saifulshihab/besttask)**: Kanban project and task manager with a built-in MCP server, so AI assistants like Claude Code and Cursor can work on your tasks. · [Live](https://besttask.vercel.app)
 - **[facebook-clone](https://github.com/saifulshihab/facebook-clone)**: Facebook UI clone with React, React Router 6 and Tailwind CSS ⭐ 120+ · [Live](https://im-not-phishing.vercel.app)
-- **[card-32](https://github.com/saifulshihab/card-32)**: real-time multiplayer card game with React and Socket.io · [Live](https://card-32-dev.netlify.app)
+- **[card-32](https://github.com/saifulshihab/card-32)**: real-time multiplayer card game with React and Socket.io · [Live](https://card-32.netlify.app)
 - **[dev-forum](https://github.com/saifulshihab/dev-forum)**: a place for developers to show their work, bid on projects and connect with recruiters · [Live](https://dev-forum-rho.vercel.app)
 - **[futbol-kick](https://github.com/saifulshihab/futbol-kick)**: football match, team and news tracker · [Live](https://futbol-kick.vercel.app)
 - **[merge-safe](https://github.com/saifulshihab/merge-safe)**: npm package for deep merges that only update existing keys · [npm](https://www.npmjs.com/package/@shiha6/merge-safe)
